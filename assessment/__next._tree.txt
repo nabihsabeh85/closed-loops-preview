@@ -1,0 +1,6 @@
+:HL["/closed-loops-preview/_next/static/chunks/1ez649dmic88k.css","style"]
+:HL["/closed-loops-preview/_next/static/media/dm_sans-s.p.0tm8u-h63rec8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/closed-loops-preview/_next/static/media/source_serif_4-s.p.34w3mzf0pwje2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"assessment","h":64,"c":"$Q2"}]]
+0:{"b":"IOwlbV82ArtWI1qgs-pqd","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
